@@ -7,8 +7,29 @@
         <mxCell id="UzgjL00skzlW72RH-mxe-1" value="开始" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="30" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="UzgjL00skzlW72RH-mxe-2" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="290" width="80" height="80" as="geometry" />
+        <mxCell id="UzgjL00skzlW72RH-mxe-2" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;选择双眸Agent使用方式&lt;/code&gt;&lt;/pre&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="307.5" y="120" width="165" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-4" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;智能问答与业务查询&lt;/code&gt;&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="335" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-5" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;双模态视觉分析&lt;/code&gt;&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-6" value="日常基础问答" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="155" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-7" value="回答问题&lt;div&gt;检索知识&lt;/div&gt;&lt;div&gt;查询社区真实状态&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="335" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-8" value="如：数学公式&lt;div&gt;基础知识&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="155" y="370" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-9" value="上传可见光和红外图&lt;br&gt;返回融合图和结论" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UzgjL00skzlW72RH-mxe-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.452;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="UzgjL00skzlW72RH-mxe-1" target="UzgjL00skzlW72RH-mxe-2">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
