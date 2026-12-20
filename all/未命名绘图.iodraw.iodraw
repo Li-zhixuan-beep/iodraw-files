@@ -31,19 +31,11 @@
         <mxCell id="UzgjL00skzlW72RH-mxe-6" value="日常基础问答" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="155" y="260" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XFdIVI8kU73h8omorjNh-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="UzgjL00skzlW72RH-mxe-7">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="390" y="450" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="UzgjL00skzlW72RH-mxe-7" value="回答问题&lt;div&gt;检索知识&lt;/div&gt;&lt;div&gt;查询社区真实状态&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="330" y="370" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="UzgjL00skzlW72RH-mxe-8" value="如：数学公式&lt;div&gt;基础知识&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="155" y="370" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="XFdIVI8kU73h8omorjNh-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="UzgjL00skzlW72RH-mxe-9" target="UzgjL00skzlW72RH-mxe-17">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UzgjL00skzlW72RH-mxe-9" value="上传可见光和红外图&lt;br&gt;返回融合图和结论" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="522" y="360" width="120" height="60" as="geometry" />
@@ -72,11 +64,6 @@
               <mxPoint x="215" y="440" />
               <mxPoint x="387" y="440" />
             </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="XFdIVI8kU73h8omorjNh-3" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="UzgjL00skzlW72RH-mxe-23">
-          <mxGeometry x="0.8289" y="3" relative="1" as="geometry">
-            <mxPoint y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
       </root>
