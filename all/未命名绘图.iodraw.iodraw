@@ -42,6 +42,9 @@
         <mxCell id="UzgjL00skzlW72RH-mxe-8" value="如：数学公式&lt;div&gt;基础知识&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="155" y="370" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="XFdIVI8kU73h8omorjNh-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="UzgjL00skzlW72RH-mxe-9" target="UzgjL00skzlW72RH-mxe-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="UzgjL00skzlW72RH-mxe-9" value="上传可见光和红外图&lt;br&gt;返回融合图和结论" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="522" y="360" width="120" height="60" as="geometry" />
         </mxCell>
