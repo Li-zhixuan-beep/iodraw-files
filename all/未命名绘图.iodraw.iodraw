@@ -34,17 +34,6 @@
         <mxCell id="UzgjL00skzlW72RH-mxe-7" value="回答问题&lt;div&gt;检索知识&lt;/div&gt;&lt;div&gt;查询社区真实状态&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="330" y="370" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="XFdIVI8kU73h8omorjNh-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="211" y="430" as="sourcePoint" />
-            <mxPoint x="362" y="460" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="211" y="440" />
-              <mxPoint x="386" y="440" />
-              <mxPoint x="386" y="460" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="UzgjL00skzlW72RH-mxe-8" value="如：数学公式&lt;div&gt;基础知识&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="155" y="370" width="120" height="60" as="geometry" />
         </mxCell>
@@ -73,15 +62,6 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="386" y="430" as="sourcePoint" />
             <mxPoint x="386" y="462.52" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="XFdIVI8kU73h8omorjNh-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.65;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="UzgjL00skzlW72RH-mxe-9" target="UzgjL00skzlW72RH-mxe-17">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="582" y="440" />
-              <mxPoint x="390" y="440" />
-              <mxPoint x="390" y="458" />
-            </Array>
           </mxGeometry>
         </mxCell>
       </root>
